@@ -404,7 +404,6 @@ includes this document.
 - `Makefile.in`: generated top-level Makefile template.
 - `missing`: generated helper for missing build tools.
 - `mkinstalldirs`: generated directory creation script.
-- `PROJECT_SOURCE_OVERVIEW.md`: this source overview.
 - `README`: Linux-port requirements and build instructions.
 - `stamp-h.in`: generated configuration-header stamp template.
 
